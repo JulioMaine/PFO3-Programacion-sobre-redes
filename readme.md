@@ -15,7 +15,7 @@ git clone https://github.com/JulioMaine/PFO3-Programacion-sobre-redes.git
 Abrí una terminal y ejecutá:
 
 ```shell
-python3 server.py
+python servidor.py
 ```
 
 ### Paso 3 — Conectar el cliente
@@ -23,7 +23,7 @@ python3 server.py
 En otra terminal, ejecutá:
 
 ```shell
-python3 client.py
+python cliente.py
 ```
 
 El programa pedirá la cantidad de peticiones a enviar. Cada una se lanza en un hilo separado de forma concurrente.
